@@ -1,4 +1,4 @@
-### Hi, I'm Seoyeon 👋
+#### Hi, I'm Seoyeon 👋
 
 PhD student in Economics at The Ohio State University, working on **macroeconomics**, **housing**, **household finance**, and **wealth inequality**.
 
