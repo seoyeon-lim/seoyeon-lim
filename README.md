@@ -2,9 +2,7 @@
 
 PhD student in Economics at The Ohio State University, working on **macroeconomics**, **housing**, **household finance**, and **wealth inequality**.
 
-🔭 Currently working on:
-- The U.S. housing boom and bust of the 2000s
-- How saving rates differ across the wealth distribution, and what that means for inequality
+🔭 Currently: housing boom–bust dynamics in the 2000s · saving heterogeneity across wealth groups
 
 🌐 [seoyeon-lim.github.io](https://seoyeon-lim.github.io)
 
