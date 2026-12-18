@@ -1,6 +1,11 @@
-### Welcome! 👋 I'm Seoyeon.
+### Hi, I'm Seoyeon 👋
 
-I am a PhD student in Economics at The Ohio State University.
-My research interests are **macroeconomics**, **housing**, **household finance**, and **wealth inequality**.
+PhD student in Economics at The Ohio State University, working on **macroeconomics**, **housing**, **household finance**, and **wealth inequality**.
 
-Outside of research, I enjoy CrossFit/HYROX 🏋️🤸🏈
+🔭 Currently working on:
+- The U.S. housing boom and bust of the 2000s
+- How saving rates differ across the wealth distribution, and what that means for inequality
+
+🌐 [seoyeon-lim.github.io](https://seoyeon-lim.github.io)
+
+Outside of research: CrossFit/HYROX 🏋️🤸🏈
